@@ -2,7 +2,7 @@
 
 ## Scope and baseline
 
-Current implementation: Phase 01 adds portable acquisition, strict vision configuration, recording, metrics and debug UI; Phase 02 adds the ROS-independent preprocessing and calibration core. No downstream recognition/navigation, ROS operational package or motor firmware is implemented. Track A installation is user-deferred; available-camera evidence is distinct from Logitech verification. The original Phase 00 design below remains the baseline.
+Current implementation: Phase 01 adds portable acquisition, strict vision configuration, recording, metrics and debug UI; Phase 02 adds the ROS-independent preprocessing and calibration core; Phase 03 adds the observational lane and road-perception core. No downstream recognition/navigation, ROS operational package or motor firmware is implemented. Track A installation is user-deferred; available-camera evidence is distinct from Logitech verification. The original Phase 00 design below remains the baseline.
 
 Phase 00 records the approved design and reserves modules. It implements no autonomy, vision algorithm, driver, operational ROS node or motor firmware. Hardware is provisional. Target: Ubuntu 24.04 LTS arm64 on Raspberry Pi 5, ROS 2 Jazzy, Gazebo Harmonic, ros2_control, Python and C/C++.
 

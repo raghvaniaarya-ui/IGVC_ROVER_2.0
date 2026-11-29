@@ -2,7 +2,7 @@
 
 Six-wheel rocker-bogie Intelligent Ground Vehicle software project for RoboFest Gujarat 6.0 IGVC.
 
-**Phase 02: ROS-independent computer-vision preprocessing core implemented.** Phase 01 camera/mock/recorded-input foundations remain intact. Track A installation is user-deferred. No robot runtime, operational firmware, model or ROS package manifest is implemented. The available camera was tested; Logitech identity and other robot hardware remain unverified. See the [Phase 02 report](docs/verification/phase02_report.md).
+**Phase 03: ROS-independent lane and road-perception core implemented.** Phase 01 acquisition and Phase 02 preprocessing foundations remain intact. Track A installation is user-deferred. No robot runtime, operational firmware, model or ROS package manifest is implemented. The available camera was tested; Logitech identity and other robot hardware remain unverified. See the [Phase 03 report](docs/verification/phase03_report.md).
 
 ## Priorities and baseline
 
@@ -23,7 +23,7 @@ Windows `.venv-win/` uses Python 3.14.7 with verified OpenCV/NumPy/PyYAML/pytest
 - [ROS contracts](docs/interfaces/ros_contracts.md), [sensor contracts](docs/interfaces/sensors.md), [MCU protocol](docs/interfaces/controller_protocol.md), [vision contracts](docs/interfaces/perception_contracts.md), [configuration](docs/interfaces/configuration.md).
 - [Inspection](docs/verification/environment_2026-11-26.md), [competition assumptions](docs/competition/README.md).
 
-`perception_core/` implements acquisition/debug foundations and the Phase 02 preprocessing core; detection, recognition and navigation algorithms remain reserved. ROS, firmware and simulation directories remain non-operational reservations. `config/vision.yaml` configures camera-only functionality, defaulting to mock input with motor output disabled. Original robot profiles remain disabled. Tests use synthetic images, mock input and local video; media stay local under ignored data directories.
+`perception_core/` implements acquisition/debug foundations, the Phase 02 preprocessing core and the Phase 03 lane/road perception core; recognition, localization and navigation remain reserved. ROS, firmware and simulation directories remain non-operational reservations. `config/vision.yaml` configures camera-only functionality, defaulting to mock input with motor output disabled. Original robot profiles remain disabled. Tests use synthetic images, mock input and local video; media stay local under ignored data directories.
 
 Future `.venv-win/` and `.venv-linux/` environments stay separate; never share their binaries or site-packages. No bootstrap/deployment command is included in Phase 00.
 
@@ -39,4 +39,4 @@ From E:\IGVC_ROVER, using the isolated Windows environment:
 
 Camera access is explicitly camera-only. Q quits; S saves; R toggles recording; P pauses preview while acquisition/recording continue; H toggles help. Source 0 is a tested index, not a verified Logitech model. DirectShow works on this host; MSMF timed out. See [usage/timing](perception_core/README.md).
 
-Phase 00 audit/report files remain historical baseline artifacts, not current runtime regression checks. ROS/robot/terrain tests remain NOT RUN. Phase 01 retains documented Linux/Logitech blockers; Phase 02 is complete for the documented preprocessing scope. Phase 03 is not authorized.
+Phase 00 audit/report files remain historical baseline artifacts, not current runtime regression checks. ROS/robot/terrain tests remain NOT RUN. Phase 01 retains documented Linux/Logitech blockers; Phase 02 and the software-only Phase 03 lane/road scope are complete. Phase 04 is not authorized.

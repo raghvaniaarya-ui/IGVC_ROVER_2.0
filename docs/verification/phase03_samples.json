@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "phase": "03",
+  "evidence_class": "MOCK",
+  "motor_output": "DISABLED",
+  "result": {
+    "valid": true,
+    "confidence": 1.0,
+    "lane_center_x": 318.48702552643016,
+    "lane_width_pixels": 394.23344325908295,
+    "tracking_status": "DETECTED",
+    "obstacle_candidates": 1
+  },
+  "outputs": [
+    {
+      "name": "input",
+      "path": "data\\captures\\phase03\\input.png",
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "sha256": "ccbd1a03769473a164245da3ebf1f2270e448b7c1facf481379cbc495054b6d2"
+    },
+    {
+      "name": "roi_mask",
+      "path": "data\\captures\\phase03\\roi_mask.png",
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "sha256": "39093bbeed17ca098acf3363b0576961c9c3967f05835fcc1adbba4a3b8ece52"
+    },
+    {
+      "name": "lane_mask",
+      "path": "data\\captures\\phase03\\lane_mask.png",
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "sha256": "72cb1ef54978d991c490099baec8a0f29b4ee91a702d8115dafc7e2753e0ad7f"
+    },
+    {
+      "name": "debug",
+      "path": "data\\captures\\phase03\\debug.png",
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "sha256": "95618081aaaf46e73c9967c64fbb2c1b3f86ae849e8f916dfa35c307c7adb080"
+    }
+  ]
+}
