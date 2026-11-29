@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "phase": "02",
+  "evidence_class": "MOCK",
+  "motor_output": "DISABLED",
+  "config": {
+    "resize": [
+      160,
+      120
+    ],
+    "color_space": "BGR",
+    "normalize": true,
+    "blur_kernel": [
+      5,
+      5
+    ],
+    "blur_sigma": 0.0,
+    "canny_low": 40,
+    "canny_high": 120,
+    "threshold_mode": "otsu",
+    "threshold_value": 127.0,
+    "adaptive_block_size": 11,
+    "adaptive_c": 2.0,
+    "contour_retrieval": "external",
+    "contour_approximation": "simple"
+  },
+  "outputs": [
+    {
+      "name": "input_bgr",
+      "path": "data\\captures\\phase02\\input_bgr.png",
+      "shape": [
+        240,
+        320,
+        3
+      ],
+      "sha256": "37b809c50c0b60082d777d5cb34de60bbceda98a8bb26e1a4445fed362779f44"
+    },
+    {
+      "name": "processed",
+      "path": "data\\captures\\phase02\\processed.png",
+      "shape": [
+        120,
+        160,
+        3
+      ],
+      "sha256": "365f15bdb5dbac13619a8ef03e52fee2942af37276d41d9fa7c53bdddfaf45a0"
+    },
+    {
+      "name": "gray",
+      "path": "data\\captures\\phase02\\gray.png",
+      "shape": [
+        120,
+        160
+      ],
+      "sha256": "bf4c0da24a2485556cc3862b13277a4fcfd44aa2368711b8ddae6e40865eb7d6"
+    },
+    {
+      "name": "edges",
+      "path": "data\\captures\\phase02\\edges.png",
+      "shape": [
+        120,
+        160
+      ],
+      "sha256": "821a5cbe8369fe4507c79eddbdbeb0ec823a724fcb6f54e9841d80b83e4303bd"
+    },
+    {
+      "name": "threshold",
+      "path": "data\\captures\\phase02\\threshold.png",
+      "shape": [
+        120,
+        160
+      ],
+      "sha256": "4a8b110567d83be7a6e8c2adc8c3cbe521e95f787a437d54d30e01f401ea59f5"
+    }
+  ]
+}
