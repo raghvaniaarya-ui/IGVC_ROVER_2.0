@@ -1,0 +1,11 @@
+{
+  "scope": "temporary_clone_only",
+  "frames": 300,
+  "camera_valid": 279,
+  "successful_two_boundary_detections": 277,
+  "failure_counts": {"low-information frame": 20, "acquisition exceeded stale limit": 1, "no usable lane geometry": 1},
+  "latency_ms": {"acquisition_mean": 25.9256, "acquisition_p95": 19.8526, "acquisition_p99": 36.2263, "acquisition_max": 3205.0039, "processing_mean": 22.4126, "processing_max": 42.2995, "total_mean": 48.3382, "total_p95": 50.2312, "total_p99": 58.7403, "total_max": 3205.0039},
+  "motor_output": "DISABLED",
+  "test_count": 107,
+  "acceptance": "CONDITIONALLY_READY"
+}

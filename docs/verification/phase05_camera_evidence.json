@@ -1,0 +1,21 @@
+{
+  "evidence_class": "PHYSICAL",
+  "camera": "Logi C270 HD WebCam",
+  "vid": "046D",
+  "pid": "0825",
+  "backend": "dshow",
+  "resolution": [1280, 720],
+  "frames": 300,
+  "lane_detections": 278,
+  "drops": 0,
+  "delivery_fps": 19.6893,
+  "mean_latency_ms": 49.9863,
+  "p50_latency_ms": 37.7918,
+  "p95_latency_ms": 50.1848,
+  "p99_latency_ms": 56.5247,
+  "max_latency_ms": 3744.0535,
+  "motor_output": "DISABLED",
+  "diagnostic_artifact": "data/captures/phase05_camera_diagnostic.png",
+  "lighting_variants": "NOT_RUN",
+  "raspberry_pi": "NOT_RUN"
+}

@@ -76,6 +76,12 @@ def test_detector_handles_curved_lane_geometry():
     assert result.curvature_pixels is not None or result.confidence > 0
 
 
+def test_detector_handles_straight_boundaries_without_curvature_exception():
+    result = LaneDetector().detect(frame(road(curved=False)))
+    assert result.valid and result.has_lane
+    assert result.curvature_pixels is None or np.isfinite(result.curvature_pixels)
+
+
 @pytest.mark.parametrize("left,right", [(False, True), (True, False), (False, False)])
 def test_missing_boundaries_are_explicit(left, right):
     result = LaneDetector().detect(frame(road(left=left, right=right)))

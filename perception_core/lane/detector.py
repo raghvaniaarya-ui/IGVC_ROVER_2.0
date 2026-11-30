@@ -128,9 +128,11 @@ class LaneDetector:
             center = (left_bottom + right_bottom) / 2
             if lane_width <= width * 0.05 or lane_width > width * 1.2:
                 return None, None, None, 0.0
-            curvature = self._curvature(left, y) + self._curvature(right, y)
+            left_curvature = self._curvature(left, y)
+            right_curvature = self._curvature(right, y)
+            curvature = (left_curvature + right_curvature) if left_curvature is not None and right_curvature is not None else None
             confidence = min(left.confidence, right.confidence, 1.0)
-            return center, lane_width, curvature / 2, confidence
+            return center, lane_width, curvature / 2 if curvature is not None else None, confidence
         boundary = left or right
         assert boundary is not None
         confidence = boundary.confidence * 0.55

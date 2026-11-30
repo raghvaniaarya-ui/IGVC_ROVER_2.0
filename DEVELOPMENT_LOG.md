@@ -77,3 +77,9 @@ Secured Phase 02 in commit `968072899cedde0fc761a4a7fbbf68cf41611f39` with annot
 - COM5 opened once at 115200; RPLIDAR SDK info/health passed, but first scan attempt failed with SDK `Wrong body size`; no hardware scan result claimed and port was closed safely.
 - Motor and actuator outputs remain disabled; no ROS, Pi deployment or navigation work started.
 - Hardware debug found the upstream SDK's 1.0 s read timeout was too short for the first A1M8 measurement body. A configurable 2.0 s timeout (plus 0.5 s motor spin-up delay) preserved the SDK parser and yielded 3 consecutive real scans; two were complete ~360° revolutions. Real recording, replay and a 2D rendered sample passed.
+# Phase 05.02 — 2026-11-30
+
+- Added ROS-independent camera integration on top of the approved CameraSource and LaneDetector, with structured health/timing output, stale-frame rejection, diagnostics and 4 new tests.
+- Physical DirectShow probe identified `Logi C270 HD WebCam` (VID_046D/PID_0825), acquired 300 frames at 1280×720 with 0 drops, produced lane geometry on 278 frames, and saved a diagnostic showing both tape boundaries. Mean end-to-end latency was 49.99 ms; one 3.74 s outlier was observed.
+- Fixed a Phase 03 curvature edge case exposed by real frames. Full suite: 105 passed. No commit, tag or push performed.
+- Second-stage audit isolated a 3.205 s maximum to DirectShow acquisition (processing max 42.3 ms), classified 20 near-black frames, added stale/low-information rejection, and verified 107 tests. Audit outcome: conditionally ready; controlled lighting/occlusion tests remain outstanding.

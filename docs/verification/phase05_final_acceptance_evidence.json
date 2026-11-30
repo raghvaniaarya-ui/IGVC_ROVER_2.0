@@ -1,0 +1,14 @@
+{
+  "scope": "temporary_clone_only",
+  "tests_passed": 107,
+  "conditions": {
+    "bright_lighting": {"success": 296, "low_confidence": 3, "no_boundary": 0, "stale": 1, "p95_ms": 53.137, "p99_ms": 57.068, "max_ms": 2863.063},
+    "low_lighting": {"success": 269, "low_confidence": 15, "no_boundary": 15, "stale": 1, "p95_ms": 78.278, "p99_ms": 285.928, "max_ms": 2500.642},
+    "floor_reflection": {"success": 299, "low_confidence": 0, "no_boundary": 0, "stale": 1, "p95_ms": 55.999, "p99_ms": 59.825, "max_ms": 2441.306},
+    "partial_obstruction": {"success": 299, "low_confidence": 0, "no_boundary": 0, "stale": 1, "p95_ms": 55.761, "p99_ms": 59.259, "max_ms": 2588.911},
+    "curved_boundaries": {"success": 0, "low_confidence": 299, "no_boundary": 0, "stale": 1, "p95_ms": 88.980, "p99_ms": 107.665, "max_ms": 2958.798},
+    "plain_floor_negative": {"camera_valid": 299, "false_lane_detections": 0, "stale": 1}
+  },
+  "motor_output": "DISABLED",
+  "acceptance": "CONDITIONALLY_READY"
+}

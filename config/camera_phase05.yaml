@@ -1,0 +1,14 @@
+schema_version: 1
+motor_output_enabled: false
+source: 0
+backend: dshow
+width: 1280
+height: 720
+fps: 30.0
+reconnect_attempts: 3
+reconnect_delay_s: 0.5
+invalid_frame_limit: 3
+open_timeout_s: 5.0
+read_timeout_s: 2.0
+stale_after_s: 1.0
+min_frame_std: 1.0
