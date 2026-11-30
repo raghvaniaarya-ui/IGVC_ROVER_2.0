@@ -1,0 +1,16 @@
+schema_version: 1
+motor_output_enabled: false
+port: COM5
+baudrate: 115200
+serial_timeout_s: 2.0
+sensor_model: RPLIDAR A1M8
+min_range_mm: 150
+max_range_mm: 12000
+min_quality: 0
+outlier_gap_mm: 500
+cluster_gap_mm: 250
+min_cluster_points: 2
+min_sector_valid_fraction: 0.25
+display_max_range_mm: 6000
+display_hz: 10
+motor_start_delay_s: 0.5

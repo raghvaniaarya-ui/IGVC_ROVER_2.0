@@ -69,3 +69,11 @@ Final independent review found two genuine validation edge cases and added regre
 ## 2026-11-29 — Phase 03 lane and road perception
 
 Secured Phase 02 in commit `968072899cedde0fc761a4a7fbbf68cf41611f39` with annotated tag `phase-02-approved`. Implemented the software-only `perception_core.lane` package: normalized ROI masks, configurable color/Hough detection, left/right polynomial geometry, conservative obstacle candidates, structured perception results, timestamp-aware bounded tracking and debug visualization. Added synthetic unit/integration coverage and Phase 03 sample artifacts. Final full suite: 92 passed. Mock/replay pipelines remained PASS with motor output DISABLED. Phase 03 synthetic detector benchmark on Windows Python 3.12.10: 100 640x480 frames, 7.098 ms/frame mean, 140.89 FPS; this is not Raspberry Pi evidence. No hardware, ROS, Gazebo, motor command or deployment was used.
+# Phase 04 — 2026-11-30
+
+- Added ROS-independent `perception_core.lidar` models, filtering, obstacle candidates, conservative free-space/safety zones, replay/recording, optional SDK acquisition and 2D viewer.
+- Added isolated optional dependencies `rplidar`, `pyserial` and matplotlib; Python 3.12.10 retained.
+- Synthetic LiDAR fixture generated and complete regression suite passed (100 tests).
+- COM5 opened once at 115200; RPLIDAR SDK info/health passed, but first scan attempt failed with SDK `Wrong body size`; no hardware scan result claimed and port was closed safely.
+- Motor and actuator outputs remain disabled; no ROS, Pi deployment or navigation work started.
+- Hardware debug found the upstream SDK's 1.0 s read timeout was too short for the first A1M8 measurement body. A configurable 2.0 s timeout (plus 0.5 s motor spin-up delay) preserved the SDK parser and yielded 3 consecutive real scans; two were complete ~360° revolutions. Real recording, replay and a 2D rendered sample passed.

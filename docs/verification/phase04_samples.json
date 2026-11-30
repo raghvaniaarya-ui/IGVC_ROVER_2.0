@@ -1,0 +1,7 @@
+{
+  "evidence": "MOCK",
+  "path": "data/captures/phase04/synthetic_scan.json",
+  "sha256": "9ef4541b3044bfb3f4a65aec0d5ccdfe7a280832039b8a8633a359982c432a71",
+  "scan_count": 1,
+  "measurement_count": 360
+}
